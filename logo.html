@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ascend vs AscendRX Concept</title>
+    <style>
+        /* বেসিক রিসেট */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            width: 100%;
+            overflow: hidden;
+        }
+
+        /* কন্টেইনার স্টাইল - পুরো স্ক্রিন জুড়ে */
+        .container {
+            display: flex;
+            width: 100%;
+            height: 100%;
+        }
+
+        /* কমন স্টাইল দুই পাশের জন্য */
+        .split {
+            flex: 1; /* দুই পাশ সমান জায়গা নেবে */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            transition: all 0.5s ease;
+            padding: 2rem;
+            position: relative;
+        }
+
+        /* বাম পাশ - ASCEND (Lifestyle & Coaching) */
+        .left {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); /* জিম/লাইফস্টাইল ব্যাকগ্রাউন্ড */
+            background-size: cover;
+            background-position: center;
+            color: #fff;
+        }
+
+        .left h1 {
+            font-size: 4rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #ff8c00; /* কমলা ভাব, এনার্জি বোঝাতে */
+            margin-bottom: 10px;
+        }
+
+        .left p {
+            font-size: 1.2rem;
+            max-width: 400px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .left .features {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        
+        .badge {
+            background: rgba(255,255,255,0.2);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            border: 1px solid #ff8c00;
+        }
+
+        /* ডান পাশ - ASCEND RX (Medical & Product) */
+        .right {
+            background-color: #f4f7f6; /* ক্লিনিক্যাল সাদা/ধূসর */
+            color: #003366; /* মেডিকেল ব্লু */
+            border-left: 5px solid #003366;
+        }
+
+        .right h1 {
+            font-size: 4rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #003366;
+            margin-bottom: 10px;
+        }
+
+        .right p {
+            font-size: 1.2rem;
+            max-width: 400px;
+            margin-bottom: 30px;
+            color: #555;
+        }
+
+        /* বাটন স্টাইল */
+        .btn {
+            padding: 15px 40px;
+            font-size: 1rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            transition: transform 0.2s;
+        }
+
+        .btn-ascend {
+            background-color: #ff8c00;
+            color: white;
+        }
+
+        .btn-rx {
+            background-color: #003366;
+            color: white;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+
+        /* হোভার এফেক্ট - মাউস নিলে বড় হবে */
+        .split:hover {
+            flex: 1.5;
+        }
+        
+        /* পণ্যের কাল্পনিক বক্স ডান পাশের জন্য */
+        .product-mockup {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        .bottle {
+            width: 60px;
+            height: 100px;
+            background: #fff;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="split left">
+            <h1>ASCEND</h1>
+            <div class="features">
+                <span class="badge">Coaching</span>
+                <span class="badge">Swag</span>
+                <span class="badge">Blood Panels</span>
+            </div>
+            <p>Transform your life. Get expert coaching, exclusive gear, and hormone health insights tailored for you.</p>
+            <button class="btn btn-ascend">Join The Program</button>
+        </div>
+
+        <div class="split right">
+            <h1>ASCEND RX</h1>
+            <div class="product-mockup">
+                <div class="bottle"><small>Peptide</small></div>
+                <div class="bottle"><small>Supps</small></div>
+            </div>
+            <p>Clinical grade peptides and supplements. Zero coaching, just pure results delivered to your door.</p>
+            <button class="btn btn-rx">Shop Products</button>
+        </div>
+    </div>
+
+</body>
+</html>

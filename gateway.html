@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Your Frequency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;700&family=Syne:wght@700&display=swap" rel="stylesheet">
+    <style>
+        .split-screen { transition: all 0.5s ease-in-out; }
+        .hover-expand:hover { width: 65%; }
+        /* Peer hover logic handled via JS or simplified via flex behavior below */
+        
+        .bg-ascend { background-color: #050505; background-image: radial-gradient(#2DD4BF 1px, transparent 1px); background-size: 40px 40px; }
+        .bg-light { background: linear-gradient(135deg, #FF4D4D 0%, #F9CB28 100%); }
+        
+        .btn-outline { border: 1px solid rgba(255,255,255,0.3); backdrop-filter: blur(10px); }
+        .btn-outline:hover { background: white; color: black; }
+    </style>
+</head>
+<body class="h-screen w-screen overflow-hidden flex flex-col md:flex-row font-sans text-white">
+
+    <div class="split-screen group relative w-full md:w-1/2 h-1/2 md:h-full bg-ascend flex flex-col items-center justify-center border-b md:border-b-0 md:border-r border-gray-800 hover:w-full md:hover:flex-grow transition-all duration-500 ease-in-out cursor-pointer">
+        <div class="absolute inset-0 bg-black/40 group-hover:bg-transparent transition duration-500"></div>
+        
+        <div class="z-10 text-center transform transition duration-500 group-hover:scale-110">
+            <h2 class="text-xs tracking-[0.4em] uppercase text-teal-400 mb-4">Precision Science</h2>
+            <h1 class="text-5xl md:text-7xl font-bold font-[Space_Grotesk] mb-8">ASCEND<span class="text-teal-400">RX</span></h1>
+            <a href="#" class="btn-outline px-8 py-3 rounded-none uppercase tracking-widest text-sm transition">Enter Protocol</a>
+        </div>
+    </div>
+
+    <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-20 pointer-events-none mix-blend-difference text-center">
+        <p class="text-xs uppercase tracking-[0.5em] font-bold">Choose Frequency</p>
+    </div>
+
+    <div class="split-screen group relative w-full md:w-1/2 h-1/2 md:h-full bg-light flex flex-col items-center justify-center hover:w-full md:hover:flex-grow transition-all duration-500 ease-in-out cursor-pointer">
+        <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition duration-500"></div>
+
+        <div class="z-10 text-center transform transition duration-500 group-hover:scale-110">
+            <h2 class="text-xs tracking-[0.4em] uppercase text-white mb-4 font-bold">High Energy</h2>
+            <h1 class="text-5xl md:text-7xl font-extrabold font-[Syne] italic mb-8">LGHTN<span class="text-yellow-300 not-italic">UP</span></h1>
+            <a href="#" class="btn-outline px-8 py-3 rounded-full uppercase tracking-widest text-sm font-bold border-2 transition">Activate Vibe</a>
+        </div>
+    </div>
+
+</body>
+</html>

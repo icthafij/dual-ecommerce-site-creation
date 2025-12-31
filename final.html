@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dual Brand Ecosystem | Final Verified Entry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- BRAND 1: ASCENDRX (Medical/Science) --- */
+        :root {
+            /* Colors based on BRAND-VISUAL-GUIDE.md */
+            --ascend-navy: #1A2332;
+            --ascend-teal: #2DD4BF;
+            --ascend-blue: #4A90E2;
+            --ascend-gray: #E8EAED;
+            
+            --light-lime: #CDFF00;
+            --light-magenta: #FF006E;
+            --light-black: #0A0A0A;
+        }
+
+        body { overflow-x: hidden; margin: 0; }
+
+        /* Ascend Styles */
+        .font-ascend { font-family: 'Inter', sans-serif; }
+        .bg-ascend-navy { background-color: var(--ascend-navy); }
+        .text-ascend-teal { color: var(--ascend-teal); }
+        
+        .clinical-card {
+            background: white;
+            border: 1px solid var(--ascend-gray);
+            transition: all 0.3s ease;
+        }
+        .clinical-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(74, 144, 226, 0.15);
+            border-color: var(--ascend-blue);
+        }
+
+        /* --- BRAND 2: LGHTNUP (Energy/Lifestyle) --- */
+        .font-light { font-family: 'Space Grotesk', sans-serif; }
+        .bg-light-black { background-color: var(--light-black); }
+        .text-light-lime { color: var(--light-lime); }
+        
+        .neon-glow {
+            text-shadow: 0 0 20px rgba(205, 255, 0, 0.4);
+        }
+        
+        .energy-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 2px solid var(--light-lime);
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+        .energy-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 30px rgba(205, 255, 0, 0.3);
+            border-color: var(--light-magenta);
+        }
+
+        /* Gradient Button for Ascend */
+        .btn-ascend {
+            background: linear-gradient(135deg, #4A90E2, #2DD4BF);
+            color: white;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <div class="flex flex-col md:flex-row min-h-screen">
+        
+        <div class="w-full md:w-1/2 bg-ascend-navy relative flex flex-col p-8 md:p-12 font-ascend border-r border-gray-800">
+            <div class="absolute top-8 left-8 flex items-center gap-3">
+                <div class="w-10 h-10 border-2 border-teal-400 flex items-center justify-center rounded-lg">
+                    <div class="w-4 h-4 bg-teal-400 transform rotate-45"></div>
+                </div>
+                <h2 class="text-2xl font-bold text-white tracking-tight">ASCEND<span class="text-ascend-teal">RX</span></h2>
+            </div>
+
+            <div class="my-auto z-10 pt-20 md:pt-0">
+                <div class="inline-block bg-white/10 text-ascend-teal text-xs font-bold px-3 py-1 rounded mb-4 uppercase tracking-widest border border-teal-500/30">
+                    Clinical Research Only
+                </div>
+                <h1 class="text-5xl md:text-6xl font-bold text-white leading-tight mb-6">
+                    Precision Peptide <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-teal-400">Therapeutics.</span>
+                </h1>
+                <p class="text-gray-400 text-lg max-w-md mb-8 leading-relaxed">
+                    Direct-to-consumer medical grade compounds. 
+                    Zero coaching. 100% Purity. 
+                    <br><span class="text-xs text-gray-500 mt-2 block">*3rd Party Lab Tested</span>
+                </p>
+
+                <div class="grid grid-cols-2 gap-4 max-w-lg">
+                    <div class="clinical-card p-4 rounded-xl cursor-pointer group">
+                        <div class="h-32 bg-gray-100 rounded-lg mb-3 overflow-hidden relative flex items-center justify-center">
+                            <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=400&q=80&v=final1" class="h-full object-cover mix-blend-multiply opacity-80 group-hover:scale-110 transition" alt="Medical Vial">
+                        </div>
+                        <h3 class="font-bold text-gray-800 text-sm">BPC-157 Pure</h3>
+                        <div class="flex justify-between items-center mt-2">
+                            <span class="text-blue-600 font-bold">$89.00</span>
+                            <span class="text-xs text-green-600 font-bold bg-green-100 px-2 py-0.5 rounded">In Stock</span>
+                        </div>
+                    </div>
+                    
+                    <div class="clinical-card p-4 rounded-xl cursor-pointer group">
+                        <div class="h-32 bg-gray-100 rounded-lg mb-3 overflow-hidden relative flex items-center justify-center">
+                            <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=400&q=80&v=final2" class="h-full object-cover mix-blend-multiply opacity-80 group-hover:scale-110 transition" alt="Lab Vial">
+                        </div>
+                        <h3 class="font-bold text-gray-800 text-sm">TB-500 Vial</h3>
+                        <div class="flex justify-between items-center mt-2">
+                            <span class="text-blue-600 font-bold">$119.00</span>
+                            <span class="text-xs text-green-600 font-bold bg-green-100 px-2 py-0.5 rounded">In Stock</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="mt-8 btn-ascend px-8 py-3 rounded-lg font-bold shadow-lg hover:shadow-xl transition transform hover:-translate-y-1 w-max">
+                    View Full Catalog
+                </button>
+            </div>
+            
+            <div class="mt-auto border-t border-gray-700 pt-6 flex gap-6 text-gray-500 text-xs font-medium">
+                <span class="flex items-center gap-1">✓ COA Included</span>
+                <span class="flex items-center gap-1">✓ HPLC Tested</span>
+                <span class="flex items-center gap-1">✓ Overnight Shipping</span>
+            </div>
+        </div>
+
+
+        <div class="w-full md:w-1/2 bg-light-black relative flex flex-col p-8 md:p-12 font-light overflow-hidden">
+            <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-purple-600 rounded-full mix-blend-screen filter blur-[100px] opacity-20 animate-pulse pointer-events-none"></div>
+            
+            <div class="absolute top-8 left-8 flex items-center gap-3 z-10">
+                <h2 class="text-3xl font-bold text-white italic tracking-tighter neon-glow">LGHTN<span class="text-light-lime not-italic">UP</span></h2>
+            </div>
+
+            <div class="my-auto z-10 relative pt-20 md:pt-0">
+                <div class="inline-block border border-light-lime text-light-lime text-xs font-bold px-3 py-1 rounded-full mb-4 uppercase tracking-widest">
+                    Lifestyle & Coaching Hub
+                </div>
+                
+                <h1 class="text-5xl md:text-7xl font-bold text-white leading-none mb-6">
+                    ACTIVATE <br>
+                    YOUR <span class="text-light-lime neon-glow">ENERGY.</span>
+                </h1>
+                
+                <p class="text-gray-300 text-lg max-w-md mb-10">
+                    The complete ecosystem for frequency wellness. 
+                    Book coaching, order lab panels, and get the gear.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    
+                    <div class="energy-card p-5 rounded-2xl col-span-2 flex items-center gap-4 cursor-pointer relative overflow-hidden group">
+                        <div class="absolute inset-0 bg-gradient-to-r from-purple-900/50 to-transparent opacity-0 group-hover:opacity-100 transition"></div>
+                        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=200&q=80" class="w-16 h-16 rounded-full border-2 border-light-lime object-cover z-10" alt="Coach">
+                        <div class="z-10">
+                            <h3 class="text-white font-bold text-xl">1:1 Coaching</h3>
+                            <p class="text-gray-300 text-xs">Custom frequency protocols & lifestyle guidance.</p>
+                            <span class="text-light-lime text-xs font-bold mt-1 block">Book Session →</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-900 border border-gray-700 p-4 rounded-xl text-center hover:border-purple-500 transition cursor-pointer">
+                        <div class="text-2xl mb-2">🩸</div>
+                        <h3 class="text-white font-bold text-sm">Blood Panels</h3>
+                        <button class="mt-2 bg-purple-600 text-white text-[10px] px-3 py-1 rounded-full">Order Kit</button>
+                    </div>
+
+                    <div class="bg-gray-900 border border-gray-700 p-4 rounded-xl text-center hover:border-light-lime transition cursor-pointer">
+                        <div class="text-2xl mb-2">👕</div>
+                        <h3 class="text-white font-bold text-sm">Official Gear</h3>
+                        <button class="mt-2 bg-light-lime text-black text-[10px] px-3 py-1 rounded-full font-bold">Shop Swag</button>
+                    </div>
+
+                </div>
+            </div>
+            
+            <div class="mt-auto pt-6 flex items-center gap-4 z-10">
+                <div class="flex -space-x-3">
+                    <div class="w-8 h-8 rounded-full bg-gray-500 border-2 border-black"></div>
+                    <div class="w-8 h-8 rounded-full bg-gray-400 border-2 border-black"></div>
+                    <div class="w-8 h-8 rounded-full bg-gray-300 border-2 border-black"></div>
+                </div>
+                <p class="text-white text-xs font-bold"><span class="text-light-lime">4.9/5</span> from 50k+ Activators</p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
